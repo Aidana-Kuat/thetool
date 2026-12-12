@@ -16,7 +16,7 @@ def main():
 
     # Run the program once for each value.
     for value in values:
-        print(f'Input: "{value}"')
+        print(f'Input: "{value}"', flush=True)
 
         try:
             result = subprocess.run(
